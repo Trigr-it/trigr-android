@@ -1,0 +1,30 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# Android
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Output
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Logs / OS
+*.log
+.DS_Store
+Thumbs.db
+
+# Keys / signing — never commit
+*.jks
+*.keystore
+release-keys/

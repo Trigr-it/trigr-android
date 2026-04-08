@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Trigr</string>
+    <string name="accessibility_service_description">Trigr expands trigger keywords into full text snippets system-wide. When you type a trigger word followed by a space, Trigr replaces it with the full expansion text from your imported config.</string>
+</resources>
